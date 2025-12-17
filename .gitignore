@@ -1,0 +1,11 @@
+# Python junk
+__pycache__/
+*.pyc
+
+# Virtual Environments
+.venv/
+env/
+venv/
+
+# Environment Variables
+.env
